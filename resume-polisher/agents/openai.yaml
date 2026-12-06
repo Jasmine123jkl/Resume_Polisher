@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resume_Polisher"
+  short_description: "把口述经历和简历初稿写成自然具体、可以直接使用的求职表述"
+  default_prompt: "用 $resume-polisher 帮我把下面这段经历改成可以放进简历的话。"
